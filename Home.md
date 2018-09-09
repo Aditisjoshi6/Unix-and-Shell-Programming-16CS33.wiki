@@ -1,0 +1,33 @@
+Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+# **Command name : bunzip2**
+## **Options:**
+1. -q : quiet
+* _Description_ : Suppress non-essential warning messages.Messages pertaining to I/O errors and other critical events will 
+                  not be suppressed.
+
+***
+
+
+2. -v : verbose
+* _Description_ : Verbose mode-show the compression ratio for each file processed.Further -v's increase the verbosity 
+                  level,spewing out lots of information which is primarily of interest for diagnostic purposes.
+***
+
+
+3. -h : help
+* _Description_ : Display a help message.
+***
+
+
+4. -L : license
+* _Description_ : Display the software version,license terms and conditions.
+
+***
+
+
+
+5. -1 : fast
+* _Description_ : Set the block size to 100 k,200 k,....900 k when compressing.Has no effect when decompressing.The --fast 
+                  alias is primarily for GNU gzip compatibility.In particular,--fast doesn't make things significantly 
+                  faster.
+***
