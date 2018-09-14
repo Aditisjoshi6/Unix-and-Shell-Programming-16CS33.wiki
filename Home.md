@@ -36,4 +36,5 @@ Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 * _Description_ : Set the block size to 100 k,200 k,....900 k when compressing.Has no effect when decompressing.The --fast 
                   alias is primarily for GNU gzip compatibility.In particular,--fast doesn't make things significantly 
                   faster.
+![](https://github.com/Aditisjoshi6/Unix-and-Shell-Programming-16CS33/blob/master/IMG_20180912_214408.jpg)
 ***
