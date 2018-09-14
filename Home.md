@@ -20,6 +20,7 @@ Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
 3. -h : help
 * _Description_ : Display a help message.
+![](https://github.com/Aditisjoshi6/Unix-and-Shell-Programming-16CS33/blob/master/IMG_20180912_213649.jpg)
 ***
 
 
