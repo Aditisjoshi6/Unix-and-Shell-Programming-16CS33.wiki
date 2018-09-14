@@ -1,5 +1,6 @@
 Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 # **Command name : bunzip2**
+![](https://github.com/Aditisjoshi6/Unix-and-Shell-Programming-16CS33/blob/master/IMG_20180912_213125.jpg)
 ## **Options:**
 1. -q : quiet
 * _Description_ : Suppress non-essential warning messages.Messages pertaining to I/O errors and other critical events will 
