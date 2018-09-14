@@ -14,6 +14,7 @@ Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 2. -v : verbose
 * _Description_ : Verbose mode-show the compression ratio for each file processed.Further -v's increase the verbosity 
                   level,spewing out lots of information which is primarily of interest for diagnostic purposes.
+![](https://github.com/Aditisjoshi6/Unix-and-Shell-Programming-16CS33/blob/master/IMG_20180912_213525.jpg)
 ***
 
 
