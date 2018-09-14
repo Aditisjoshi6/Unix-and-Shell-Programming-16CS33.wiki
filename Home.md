@@ -27,7 +27,7 @@ Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
 4. -L : license
 * _Description_ : Display the software version,license terms and conditions.
-
+![](https://github.com/Aditisjoshi6/Unix-and-Shell-Programming-16CS33/blob/master/IMG_20180912_213815.jpg)
 ***
 
 
