@@ -21,7 +21,6 @@ Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 * Explanation of Output : Increased verbosity level.
 ***
 
-
 3. -h : help
 * _Description_ : Display a help message.
 
